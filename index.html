@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Weather App — Open-Meteo</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header class="hero">
+			<div class="hero-inner">
+				<img src="images/hero.svg" alt="Weather illustration"/>
+				<div class="hero-text">
+					<h1>Weather Lookup</h1>
+					<p class="lead">Type a city name and get current weather (uses Open‑Meteo).</p>
+				</div>
+			</div>
+		</header>
+
+		<main class="container">
+			<div class="controls">
+				<input id="cityInput" placeholder="e.g. London, New York, Tokyo" />
+				<button id="searchBtn">Search</button>
+			</div>
+
+			<div class="samples">
+				<span>Try:</span>
+				<button class="sample">London</button>
+				<button class="sample">New York</button>
+				<button class="sample">Tokyo</button>
+				<button class="sample">Sydney</button>
+			</div>
+
+			<section id="result" class="card hidden">
+				<div class="result-head">
+					<img id="icon" class="icon" src="images/sun.svg" alt="weather icon" />
+					<h2 id="location"></h2>
+				</div>
+				<div id="current" class="grid">
+					<div><strong>Temperature:</strong> <span id="temp"></span></div>
+					<div><strong>Wind:</strong> <span id="wind"></span></div>
+					<div><strong>Condition:</strong> <span id="cond"></span></div>
+					<div><strong>Time:</strong> <span id="time"></span></div>
+				</div>
+				<div id="extra" class="muted"></div>
+			</section>
+
+			<div id="message" class="muted"></div>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>
+
